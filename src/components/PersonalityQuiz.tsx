@@ -20,7 +20,7 @@ const CHARS: Record<
     strengths: ["Astucia", "Ingenio", "Prudencia", "Amor por los tuyos"],
     ojo: "Le das tantas vueltas a las cosas que a veces te cuesta decidir, y te empeñas en cargar con todo sin pedir ayuda. Acuérdate del ánfora de Eolo: tras seis días sin dormir para vigilarla, Odiseo acabó creyéndose un canguro.",
     moment: "Cuando Odiseo engaña al cíclope Polifemo diciéndole que se llama Nadie.",
-    color: "text-azure-600 dark:text-azure-300",
+    color: "text-myth-700 dark:text-white",
     bar: "bg-azure-500",
     ring: "border-azure-500",
   },
@@ -33,7 +33,7 @@ const CHARS: Record<
     strengths: ["Valentía", "Sinceridad", "Lealtad", "Sentido del humor"],
     ojo: "Tu genio se enciende en un segundo y a veces te lanzas sin pensar. Recuerda la isla de los lotófagos: no todo lo que tiene buena pinta es buena idea.",
     moment: "Cuando Mareticles esconde todas las espadas del campamento para evitar el ataque a Ísmaro.",
-    color: "text-myth-500 dark:text-myth-300",
+    color: "text-myth-700 dark:text-white",
     bar: "bg-myth-400",
     ring: "border-myth-400",
   },
@@ -46,7 +46,7 @@ const CHARS: Record<
     strengths: ["Bondad", "Justicia", "Prudencia", "Valor que crece"],
     ojo: "A veces dudas de ti y te dejas llevar por lo que dicen los demás. Confía en tu criterio: llevas dentro mucha más fuerza de la que crees.",
     moment: "Cuando Telémaco entra en el salón del palacio y planta cara a los pretendientes.",
-    color: "text-forest-700 dark:text-forest-300",
+    color: "text-myth-700 dark:text-white",
     bar: "bg-forest-500",
     ring: "border-forest-500",
   },
@@ -121,9 +121,9 @@ function shuffle<T>(a: T[]) {
 
 const card = "rounded-2xl border border-parchment-200 dark:border-night-700 bg-white dark:bg-night-900 shadow-sm";
 const primaryBtn =
-  "inline-flex items-center justify-center rounded-xl font-semibold px-6 py-3 bg-azure-600 dark:bg-night-600 text-white hover:bg-azure-700 dark:hover:bg-night-700 shadow-sm hover:shadow-md active:scale-[0.98] transition-all";
+  "inline-flex items-center justify-center rounded-xl font-semibold px-6 py-3 bg-myth-500 dark:bg-night-600 text-white hover:bg-myth-600 dark:hover:bg-night-700 shadow-sm hover:shadow-md active:scale-[0.98] transition-all";
 const secondaryBtn =
-  "inline-flex items-center justify-center rounded-xl font-semibold px-6 py-3 border-2 border-azure-400 dark:border-night-400 text-azure-700 dark:text-night-300 hover:bg-azure-50 dark:hover:bg-night-800/50 transition-all";
+  "inline-flex items-center justify-center rounded-xl font-semibold px-6 py-3 border-2 border-myth-400 dark:border-night-400 text-myth-700 dark:text-night-300 hover:bg-myth-50 dark:hover:bg-night-800/50 transition-all";
 
 export function PersonalityQuiz() {
   const [step, setStep] = useState<"start" | "ask" | "result">("start");
